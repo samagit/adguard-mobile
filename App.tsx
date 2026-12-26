@@ -47,7 +47,7 @@ function MainApp() {
         backgroundColor: '#0f172a',
       }}>
         <Text style={{ color: '#f1f5f9', fontSize: 18, fontWeight: 'bold' }}>
-          🛡️ AdGuard Home
+          🛡️ Nodewick
         </Text>
         <TouchableOpacity onPress={clearCredentials}>
           <Text style={{ color: '#64748b', fontSize: 13 }}>Disconnect</Text>

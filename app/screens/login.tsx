@@ -32,7 +32,7 @@ export default function LoginScreen({ onLogin }: { onLogin: () => void }) {
 
   const handleConnect = async () => {
     if (!host || !username || !password) {
-      Alert.alert("Error", "Please fill in all AdGuard Home fields");
+      Alert.alert("Error", "Please fill in all server fields");
       return;
     }
     if (opnsenseEnabled && (!opnsenseHost || !opnsenseKey || !opnsenseSecret)) {
@@ -91,7 +91,7 @@ export default function LoginScreen({ onLogin }: { onLogin: () => void }) {
             <Text style={{ fontSize: 36 }}>🛡️</Text>
           </View>
           <Text style={{ color: "#f1f5f9", fontSize: 24, fontWeight: "bold" }}>
-            AdGuard Home
+            Nodewick
           </Text>
           <Text style={{ color: "#64748b", fontSize: 14, marginTop: 4 }}>
             Connect to your instance

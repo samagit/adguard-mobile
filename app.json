@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "AdGuard Mobile",
+    "name": "Nodewick",
     "slug": "adguard-mobile",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
@@ -17,11 +17,11 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/icon.png",
+        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0d1f3c"
       },
       "package": "com.samagit.adguardmobile",
-      "versionCode": 10,
+      "versionCode": 11,
       "predictiveBackGestureEnabled": false
     },
     "web": {

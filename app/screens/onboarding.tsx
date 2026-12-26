@@ -32,10 +32,10 @@ const SLIDES: Slide[] = [
   {
     icon: "shield-checkmark-outline",
     iconColor: "#3b82f6",
-    title: "Welcome to\nAdGuard Mobile",
+    title: "Welcome to\nNodewick",
     subtitle:
-      "A mobile companion app for AdGuard Home — the self-hosted DNS filter that blocks ads, trackers, and malware across your entire home network.",
-    tip: "This app does NOT work standalone. It requires AdGuard Home running on your network.",
+      "A mobile companion for your self-hosted DNS filter. Block ads, trackers, and malware across your entire home network.",
+    tip: "This app does NOT work standalone. It requires a compatible DNS server (AdGuard Home) running on your network.",
   },
   {
     icon: "server-outline",
@@ -45,7 +45,7 @@ const SLIDES: Slide[] = [
     bullets: [
       {
         icon: "checkmark-circle-outline",
-        text: "AdGuard Home installed on your router or a device on your home network",
+        text: "A DNS filter server installed on your router or a device on your home network",
       },
       {
         icon: "checkmark-circle-outline",
@@ -53,15 +53,15 @@ const SLIDES: Slide[] = [
       },
       {
         icon: "checkmark-circle-outline",
-        text: "Your AdGuard Home username and password",
+        text: "Your DNS server username and password",
       },
       {
         icon: "wifi-outline",
-        text: "Your phone connected to the same WiFi network as AdGuard Home",
+        text: "Your phone connected to the same WiFi network as your DNS server",
       },
     ],
     link: {
-      label: "Get AdGuard Home (free) →",
+      label: "Compatible server: AdGuard Home →",
       url: "https://github.com/AdguardTeam/AdGuardHome",
     },
   },
@@ -69,7 +69,7 @@ const SLIDES: Slide[] = [
     icon: "phone-portrait-outline",
     iconColor: "#f59e0b",
     title: "What you can do",
-    subtitle: "Once connected, AdGuard Mobile gives you:",
+    subtitle: "Once connected, Nodewick gives you:",
     bullets: [
       { icon: "stats-chart-outline",    text: "Live DNS stats and protection toggle" },
       { icon: "phone-portrait-outline", text: "Discover and manage all devices on your network" },

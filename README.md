@@ -1,4 +1,4 @@
-# AdGuard Mobile
+# Nodewick
 
 A React Native mobile companion app for [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) — manage your home DNS filter from your phone.
 
