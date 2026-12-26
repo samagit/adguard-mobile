@@ -1,86 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Nodewick</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 24px; color: #1e293b; line-height: 1.7; }
-    h1 { font-size: 28px; color: #0f172a; }
-    h2 { font-size: 18px; color: #0f172a; margin-top: 32px; }
-    p, li { font-size: 15px; color: #334155; }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
-    th, td { text-align: left; padding: 10px 12px; border: 1px solid #e2e8f0; font-size: 14px; }
-    th { background: #f8fafc; font-weight: 600; }
-    a { color: #2563eb; }
-    .updated { color: #64748b; font-size: 14px; }
-    .summary { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; border-radius: 4px; margin: 24px 0; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nodewick Privacy Policy | Magisoft.ca</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2937; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #6b7280; font-size: 0.95rem; }
+  table { border-collapse: collapse; margin: 1rem 0; }
+  td { padding: 4px 16px 4px 0; vertical-align: top; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+</style>
 </head>
 <body>
 
 <h1>Privacy Policy for Nodewick</h1>
-<p class="updated">Last updated: April 2026</p>
+<p class="meta">Effective date: December 26, 2026 · Last updated: December 26, 2026</p>
 
-<div class="summary">
-  <strong>Short version:</strong> Nodewick does not collect, store, or transmit any personal data to any server other than your own AdGuard Home instance.
-</div>
+<p>This privacy policy applies to the <strong>Nodewick</strong> mobile application (Android package name
+<code>com.samagit.adguardmobile</code>), published on Google Play by the developer <strong>Magisoft.ca</strong>.
+Magisoft.ca is the trade name of <strong>Magisoft Consulting Inc.</strong>, a company based in Ottawa, Ontario, Canada
+("Magisoft", "we", "us").</p>
 
-<h2>Overview</h2>
-<p>Nodewick is an open-source mobile companion app for AdGuard Home. This privacy policy explains how the app handles your data.</p>
-
-<h2>Data We Collect</h2>
-<p>Nodewick does not collect any data. Specifically:</p>
-<ul>
-  <li>No analytics</li>
-  <li>No crash reporting sent to third parties</li>
-  <li>No advertising identifiers</li>
-  <li>No usage tracking</li>
-  <li>No account registration required</li>
-</ul>
-
-<h2>Data Stored on Your Device</h2>
-<p>The app stores the following information <strong>locally on your device only</strong>, using Android's secure encrypted storage (<code>expo-secure-store</code>):</p>
-<ul>
-  <li>Your AdGuard Home host address (IP and port)</li>
-  <li>Your AdGuard Home username</li>
-  <li>Your AdGuard Home password (encrypted)</li>
-  <li>Your OPNsense API key and secret (encrypted, if OPNsense integration is enabled)</li>
-</ul>
-<p>This information never leaves your device except to communicate directly with your own AdGuard Home and OPNsense instances on your local network.</p>
-
-<h2>Network Communication</h2>
-<p>Nodewick communicates exclusively with:</p>
-<ol>
-  <li><strong>Your AdGuard Home instance</strong> — all DNS stats, device lists, query logs, and settings are fetched directly from your self-hosted AdGuard Home server on your local network.</li>
-  <li><strong>Your OPNsense instance</strong> (optional) — DHCP lease data is fetched from your self-hosted OPNsense router for MAC-based device identification. This is only used if you enable OPNsense integration.</li>
-  <li><strong>api.macvendors.com</strong> — used to look up device manufacturer names from MAC address prefixes (OUI lookup). Only the first 3 octets of a MAC address are sent, never a full MAC address.</li>
-</ol>
-<p>No other external servers are contacted.</p>
-
-<h2>Third-Party Services</h2>
 <table>
-  <tr><th>Service</th><th>Purpose</th><th>Data Sent</th></tr>
-  <tr><td>api.macvendors.com</td><td>Device manufacturer lookup</td><td>MAC OUI prefix only (3 octets)</td></tr>
+  <tr><td>App name</td><td>Nodewick</td></tr>
+  <tr><td>Package name</td><td>com.samagit.adguardmobile</td></tr>
+  <tr><td>Developer (Google Play)</td><td>Magisoft.ca</td></tr>
+  <tr><td>Legal entity</td><td>Magisoft Consulting Inc.</td></tr>
+  <tr><td>Contact</td><td><a href="mailto:info@magisoft.ca">info@magisoft.ca</a></td></tr>
+  <tr><td>Website</td><td><a href="https://magisoft.ca">https://magisoft.ca</a></td></tr>
 </table>
-<p>No advertising networks, analytics platforms, or social media SDKs are included in this app.</p>
 
-<h2>Children's Privacy</h2>
-<p>Nodewick is a network management tool intended for use by adults. It does not knowingly collect any information from children under 13.</p>
+<h2>1. Summary</h2>
+<p>Nodewick does not collect, sell, or share any personal data with Magisoft or any third party for advertising,
+analytics, or tracking. The app has no user accounts, no analytics SDKs, and no advertising.</p>
 
-<h2>Open Source</h2>
-<p>Nodewick is fully open source under the GPL v3 license. You can review all code at:<br>
-<a href="https://github.com/samagit/adguard-mobile">https://github.com/samagit/adguard-mobile</a></p>
+<h2>2. Information stored on your device</h2>
+<p>To connect to the servers you choose, Nodewick stores the following information <strong>only on your device</strong>,
+encrypted using the operating system's secure storage:</p>
+<ul>
+  <li>The address, username, and password of your DNS filter server (for example, an AdGuard Home instance).</li>
+  <li>Optionally, the address and API credentials of your OPNsense router.</li>
+  <li>App preferences, such as whether you have completed onboarding.</li>
+</ul>
+<p>This information never leaves your device except to connect to the servers you configured. Magisoft never receives it.
+Uninstalling the app deletes it.</p>
 
-<h2>Changes to This Policy</h2>
-<p>If this policy changes, the updated version will be posted at this URL and the "Last updated" date will be revised.</p>
+<h2>3. Network connections</h2>
+<p>Nodewick connects only to:</p>
+<ul>
+  <li><strong>Your own DNS filter server</strong> (such as AdGuard Home), to display statistics, devices, and query logs, and
+  to apply the blocking settings you choose.</li>
+  <li><strong>Your own OPNsense router</strong>, if you enable that optional integration, to read DHCP lease information
+  (device names, IP and MAC addresses) on your local network.</li>
+  <li><strong>api.macvendors.com</strong>, to look up the manufacturer of a network device. Only the first three octets
+  of a device's MAC address (the manufacturer prefix) are sent. This prefix identifies a hardware vendor, not a person
+  or a specific device.</li>
+</ul>
+<p>Data retrieved from your servers (such as DNS query logs and device lists) is displayed in the app and is not sent to
+Magisoft or any other party.</p>
 
-<h2>Contact</h2>
-<p>If you have questions about this privacy policy, open an issue at:<br>
-<a href="https://github.com/samagit/adguard-mobile/issues">https://github.com/samagit/adguard-mobile/issues</a></p>
+<h2>4. Data sharing</h2>
+<p>We do not sell, rent, or share personal data. We do not use third-party analytics, crash reporting, or advertising
+services.</p>
 
-<hr>
-<p><em>Nodewick is an independent open-source project and is not affiliated with AdGuard Software Ltd.</em></p>
+<h2>5. Children</h2>
+<p>Nodewick is a network administration tool and is not directed at children. We do not knowingly collect personal
+information from anyone, including children.</p>
+
+<h2>6. Security</h2>
+<p>Credentials are stored using the device's encrypted secure storage. Connections to your servers use the protocol you
+configure (HTTP or HTTPS); we recommend HTTPS wherever your server supports it.</p>
+
+<h2>7. Your choices</h2>
+<p>You can log out at any time to remove stored credentials, or uninstall the app to delete all locally stored data.
+Because we do not hold any of your data, there is nothing for us to access, correct, or delete on our side.</p>
+
+<h2>8. Open source</h2>
+<p>Nodewick is open-source software licensed under the GNU GPL v3. You can review its source code at
+<a href="https://github.com/samagit/adguard-mobile">https://github.com/samagit/adguard-mobile</a>.</p>
+
+<h2>9. Trademarks</h2>
+<p>Nodewick is an independent project by Magisoft.ca and is not affiliated with, endorsed by, or sponsored by AdGuard
+Software Ltd. "AdGuard" is a trademark of its owner.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>We may update this policy from time to time. Changes will be posted on this page with an updated "Last updated" date.</p>
+
+<h2>11. Contact</h2>
+<p>For questions about this privacy policy, contact Magisoft Consulting Inc. at
+<a href="mailto:info@magisoft.ca">info@magisoft.ca</a>.</p>
 
 </body>
 </html>
